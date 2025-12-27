@@ -1,0 +1,7 @@
+# Игнорируем всё, что не нужно на GitHub
+venv/
+.env
+__pycache__/
+*.pyc
+.env.local
+.env.dev
